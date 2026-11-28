@@ -1,0 +1,2 @@
+- [ ] Fix the production post-build script and GitHub Pages upload path to use `dist/client`; verify generated files.
+- [ ] Present trip packages as group size plus hotel stars, using 5 PAX + 3 Star, 7 PAX + 4 Star, and an assumed 9 PAX + 5 Star; preserve current price calculations.
