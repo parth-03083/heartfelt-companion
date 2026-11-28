@@ -8,6 +8,8 @@ export const Route = createFileRoute("/about")({
       { name: "description", content: "Learn about Horizon Bound's vision, purpose, and how we craft unforgettable travel experiences." },
       { property: "og:title", content: "About Us — Horizon Bound" },
       { property: "og:description", content: "Learn about Horizon Bound's vision, purpose, and how we craft unforgettable travel experiences." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: AboutPage,

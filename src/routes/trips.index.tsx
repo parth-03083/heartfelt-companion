@@ -8,6 +8,10 @@ export const Route = createFileRoute("/trips/")({
     meta: [
       { title: "All Trips — Horizon Bound" },
       { name: "description", content: "Browse our curated group, domestic and international trips. Filter by country and pick your next adventure." },
+      { property: "og:title", content: "All Trips — Horizon Bound" },
+      { property: "og:description", content: "Browse our curated group, domestic and international trips. Filter by country and pick your next adventure." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: TripsPage,

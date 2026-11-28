@@ -14,7 +14,12 @@ export const Route = createFileRoute("/trips/$id")({
       ? [
           { title: `${loaderData.trip.name} — Horizon Bound` },
           { name: "description", content: loaderData.trip.overview },
+          { property: "og:title", content: `${loaderData.trip.name} — Horizon Bound` },
+          { property: "og:description", content: loaderData.trip.overview },
+          { property: "og:type", content: "website" },
+          { name: "twitter:card", content: "summary_large_image" },
           { property: "og:image", content: loaderData.trip.image },
+          { name: "twitter:image", content: loaderData.trip.image },
         ]
       : [],
   }),

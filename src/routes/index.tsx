@@ -7,6 +7,12 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: "Horizon Bound — Curated Group, Domestic & International Trips" },
       { name: "description", content: "Handcrafted travel experiences across India and the world. Group trips, custom itineraries and 25,000+ happy travellers." },
+      { property: "og:title", content: "Horizon Bound — Curated Group, Domestic & International Trips" },
+      { property: "og:description", content: "Handcrafted travel experiences across India and the world. Group trips, custom itineraries and 25,000+ happy travellers." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=900&q=80" },
+      { name: "twitter:image", content: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=900&q=80" },
     ],
   }),
   component: Home,
