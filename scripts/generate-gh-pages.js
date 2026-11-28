@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const publicDir = path.resolve('.output/public');
+const publicDir = path.resolve('dist/client');
 const assetsDir = path.join(publicDir, 'assets');
 
 if (!fs.existsSync(assetsDir)) {
@@ -51,4 +51,4 @@ const htmlContent = `<!DOCTYPE html>
 fs.writeFileSync(path.join(publicDir, 'index.html'), htmlContent);
 fs.writeFileSync(path.join(publicDir, '404.html'), htmlContent);
 
-console.log('Successfully generated index.html and 404.html in .output/public for GitHub Pages static hosting.');
+console.log(`Successfully generated index.html and 404.html in ${publicDir} for GitHub Pages static hosting.`);
